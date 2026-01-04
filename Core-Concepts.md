@@ -1,0 +1,5 @@
+- **Signals**: Best‑effort device/network/user signals derived from browser APIs or headers.
+- **Tier**: A derived capability bucket (`base | lite | rich | ultra`).
+- **Features**: Concrete capabilities derived from tier + signals (motion, smooth scrolling, audio, etc.).
+- **Layers**: Declarative gates for enabling enhancements based on tier or features.
+- **Upgrades**: Lazy‑load enhancements at the right time (idle/visibility/interaction/timeout).
